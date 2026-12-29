@@ -1,0 +1,5 @@
+key.json
+*.env
+target/
+build/
+.dart_tool/
